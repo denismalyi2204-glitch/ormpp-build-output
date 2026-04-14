@@ -1,0 +1,40 @@
+[ 28%] Built target sqlite3
+[ 42%] Building CXX object tests/CMakeFiles/test_ormpp.dir/test_ormpp.cpp.o
+[ 57%] Building CXX object tests/CMakeFiles/test_ormpp.dir/main.cpp.o
+[ 71%] Linking CXX executable test_ormpp
+[ 71%] Built target test_ormpp
+[ 85%] Building CXX object example/CMakeFiles/ormpp_example.dir/main.cpp.o
+/home/ubumba64/denismalyi2204/ormpp/example/main.cpp: In function ‘int main()’:
+/home/ubumba64/denismalyi2204/ormpp/example/main.cpp:80:34: warning: ‘bool ormpp::dbng<DB>::delete_records(Args&& ...) [with T = person; Args = {}; DB = ormpp::sqlite]’ is deprecated [-Wdeprecated-declarations]
+   80 |     sqlite.delete_records<person>();
+      |     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~
+In file included from /home/ubumba64/denismalyi2204/ormpp/example/main.cpp:16:
+/home/ubumba64/denismalyi2204/ormpp/ormpp/dbng.hpp:105:23: note: declared here
+  105 |   [[deprecated]] bool delete_records(Args &&...where_condition) {
+      |                       ^~~~~~~~~~~~~~
+/home/ubumba64/denismalyi2204/ormpp/example/main.cpp:83:36: warning: ‘std::vector<T> ormpp::dbng<DB>::query(Args&& ...) [with T = person; Args = {}; DB = ormpp::sqlite]’ is deprecated [-Wdeprecated-declarations]
+   83 |     auto vec = sqlite.query<person>();
+      |                ~~~~~~~~~~~~~~~~~~~~^~
+/home/ubumba64/denismalyi2204/ormpp/ormpp/dbng.hpp:113:33: note: declared here
+  113 |   [[deprecated]] std::vector<T> query(Args &&...args) {
+      |                                 ^~~~~
+/home/ubumba64/denismalyi2204/ormpp/example/main.cpp:90:35: warning: ‘bool ormpp::dbng<DB>::delete_records(Args&& ...) [with T = student; Args = {}; DB = ormpp::sqlite]’ is deprecated [-Wdeprecated-declarations]
+   90 |     sqlite.delete_records<student>();
+      |     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~
+/home/ubumba64/denismalyi2204/ormpp/ormpp/dbng.hpp:105:23: note: declared here
+  105 |   [[deprecated]] bool delete_records(Args &&...where_condition) {
+      |                       ^~~~~~~~~~~~~~
+/home/ubumba64/denismalyi2204/ormpp/example/main.cpp:96:39: warning: ‘std::vector<T> ormpp::dbng<DB>::query(Args&& ...) [with T = student; Args = {const char (&)[15], const char (&)[18]}; DB = ormpp::sqlite]’ is deprecated [-Wdeprecated-declarations]
+   96 |       auto vec = sqlite.query<student>("name='purecpp'", "order by age desc");
+      |                  ~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/ubumba64/denismalyi2204/ormpp/ormpp/dbng.hpp:113:33: note: declared here
+  113 |   [[deprecated]] std::vector<T> query(Args &&...args) {
+      |                                 ^~~~~
+/home/ubumba64/denismalyi2204/ormpp/example/main.cpp:102:39: warning: ‘std::vector<T> ormpp::dbng<DB>::query(Args&& ...) [with T = student; Args = {const char (&)[6], const char (&)[17], const char (&)[8]}; DB = ormpp::sqlite]’ is deprecated [-Wdeprecated-declarations]
+  102 |       auto vec = sqlite.query<student>("age=3", "order by id desc", "limit 1");
+      |                  ~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/ubumba64/denismalyi2204/ormpp/ormpp/dbng.hpp:113:33: note: declared here
+  113 |   [[deprecated]] std::vector<T> query(Args &&...args) {
+      |                                 ^~~~~
+[100%] Linking CXX executable ormpp_example
+[100%] Built target ormpp_example

@@ -1,0 +1,6 @@
+../ormpp/build/example/ormpp_example
+../ormpp/build/CMakeFiles/3.28.3/CMakeDetermineCompilerABI_C.bin
+../ormpp/build/CMakeFiles/3.28.3/CompilerIdCXX/a.out
+../ormpp/build/CMakeFiles/3.28.3/CompilerIdC/a.out
+../ormpp/build/CMakeFiles/3.28.3/CMakeDetermineCompilerABI_CXX.bin
+../ormpp/build/tests/test_ormpp
